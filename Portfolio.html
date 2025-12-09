@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gurpreet Sidhuvirdi | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="https://chaseohlson.com/static/ff3b3972b317ebe4e96c924b53c9b2a5/c26cb/logo-grey.png" alt="Logo" />
+    </div>
+    <nav class="navbar">
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#projects">PROJECTS</a>
+      <span class="divider">|</span>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p>Hi, my name is</p>
+      <h1><span>GURPREET SIDHUVIRDI</span></h1>
+      <h3>I'm a developer</h3>
+      <a href="https://drive.google.com/file/d/1HRntJIeqgKTpS2hIbgtCXRRRqkX61DiM/view" class="btn">DOWNLOAD CV</a>
+    </div>
+    <div class="hero-image">
+      <img src="profile_photo.jpg" alt="Profile photo">
+    </div>
+  </section>
+
+  <main class="main-content" id="about">
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I’m a front-end developer with a keen eye for clean design and user experience.  
+        I love transforming ideas into functional, visually appealing web interfaces using HTML, CSS, and JavaScript.  
+        My goal is to build websites that not only look good but also feel smooth and intuitive to use.  
+        <br><br>
+        Beyond coding, I enjoy experimenting with UI concepts, optimizing performance, and learning new frameworks to enhance my development workflow.  
+        I believe that great design and thoughtful code go hand in hand — and that’s what I strive to achieve in every project I work on.
+      </p>
+    </section>
+  </main>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-category">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li><strong>C++</strong> – Experienced in problem-solving and implementing object-oriented programming concepts.</li>
+        <li><strong>JavaScript</strong> – Skilled in writing clean, interactive, and dynamic client-side scripts.</li>
+        <li><strong>HTML</strong> – Proficient in creating structured and accessible web layouts.</li>
+        <li><strong>CSS</strong> – Adept at designing responsive, modern, and visually appealing interfaces.</li>
+      </ul>
+    </div>
+
+    <div class="skills-category">
+      <h3>Interpersonal Skills</h3>
+      <p>
+        Strong communication, teamwork, and team management skills — developed through my experience as a manager in the content industry.
+      </p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <a href="http://legalweb1.netlify.app/" target="_blank" class="project-card">
+        <h3>Project 1</h3>
+      </a>
+
+      <div class="project-card"><h3>Project 2</h3></div>
+      <div class="project-card"><h3>Project 3</h3></div>
+      <div class="project-card"><h3>Project 4</h3></div>
+      <div class="project-card"><h3>Project 5</h3></div>
+      <div class="project-card"><h3>Project 6</h3></div>
+      <div class="project-card"><h3>Project 7</h3></div>
+      <div class="project-card"><h3>Project 8</h3></div>
+      <div class="project-card"><h3>Project 9</h3></div>
+
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <h3>Gurpreet Sidhuvirdi</h3>
+      </div>
+
+      <div class="footer-right">
+        <p>Email: <a href="mailto:gurpreetsidhuvirdi@gmail.com">gurpreetsidhuvirdi@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/gurpreet-sidhuvirdi-84908427b/">https://www.linkedin.com/in/gurpreet-sidhuvirdi-84908427b</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Gurpreet Sidhuvirdi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
